@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO -->
+  <title>Trip Cost Calculator | WanderLux Travel Agency</title>
+  <meta name="description" content="Estimate your holiday cost in seconds. Choose a destination, number of travellers, trip length and travel style — the WanderLux calculator does the rest.">
+  <meta name="keywords" content="trip cost calculator, travel budget estimator, holiday cost, travel planner">
+  <meta name="author" content="WanderLux Travel Agency">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Trip Cost Calculator | WanderLux Travel Agency">
+  <meta property="og:description" content="Estimate your holiday cost in seconds with the WanderLux Trip Cost Calculator.">
+  <meta property="og:image" content="images/page-calculator.jpg">
+  <!-- Favicon & fonts -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/calculator.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!--  Header / Navigation  -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="WanderLux Travel Agency — home">
+        <svg class="brand-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" stroke="#d4a643" stroke-width="2.5"/>
+          <path d="M24 8l4.5 11.5L40 24l-11.5 4.5L24 40l-4.5-11.5L8 24l11.5-4.5z" fill="#d4a643"/>
+          <circle cx="24" cy="24" r="3.5" fill="#0d2440"/>
+        </svg>
+        <span class="brand-name">Wander<span class="brand-accent">Lux</span></span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="primary-menu">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="destinations.html">Destinations &amp; Services</a></li>
+        <li><a class="nav-link" href="calculator.html" aria-current="page">Trip Cost Calculator</a></li>
+        <li><a class="nav-link" href="appointment.html">Appointment</a></li>
+        <li><a class="nav-link" href="about.html">About Us</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <!--  Page hero  -->
+    <section class="page-hero page-hero--calculator">
+      <div class="container">
+        <h1>Trip Cost Calculator</h1>
+        <p>Tell us where, who and how long — we'll estimate your trip cost instantly.</p>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">›</span>
+          <span aria-current="page">Trip Cost Calculator</span>
+        </nav>
+      </div>
+    </section>
+
+    <!--  Calculator  -->
+    <section class="section" aria-labelledby="calc-heading">
+      <div class="container">
+        <div class="section-head" data-animate="fade-up">
+          <span class="kicker">Plan Your Budget</span>
+          <h2 id="calc-heading">Estimate Your Trip in Seconds</h2>
+          <p class="lede">Powered by our live package rates. Adjust any option and watch the estimate update.</p>
+        </div>
+
+        <div class="calc-layout">
+          <!-- Input form -->
+          <form class="form-card" id="calculator-form" data-animate="fade-right" novalidate>
+            <div class="form-grid">
+              <div class="form-field form-field--full">
+                <label for="calc-destination">Destination<span class="required-mark" aria-hidden="true">*</span></label>
+                <select id="calc-destination" name="destination" required aria-describedby="destination-hint">
+                  <option value="">— Choose a destination —</option>
+                  <!-- Options are populated from the rates data in js/calculator.js -->
+                </select>
+                <p class="field-hint" id="destination-hint">Rates shown after you choose a destination.</p>
+                <p class="field-error" id="calc-destination-error" role="alert"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="calc-travellers">Number of travellers<span class="required-mark" aria-hidden="true">*</span></label>
+                <input type="number" id="calc-travellers" name="travellers" inputmode="numeric"
+                       min="1" max="20" step="1" value="2" required>
+                <p class="field-hint">Between 1 and 20 travellers.</p>
+                <p class="field-error" id="calc-travellers-error" role="alert"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="calc-days">Number of days<span class="required-mark" aria-hidden="true">*</span></label>
+                <input type="number" id="calc-days" name="days" inputmode="numeric"
+                       min="1" max="60" step="1" value="5" required>
+                <p class="field-hint">Between 1 and 60 days.</p>
+                <p class="field-error" id="calc-days-error" role="alert"></p>
+              </div>
+
+              <div class="form-field form-field--full">
+                <fieldset class="style-options">
+                  <legend>Travel style<span class="required-mark" aria-hidden="true">*</span></legend>
+
+                  <div class="style-option">
+                    <input type="radio" id="style-budget" name="travel-style" value="budget">
+                    <label for="style-budget">
+                      <span class="style-name">Budget</span>
+                      <span class="style-note">Smart savings · × 0.75</span>
+                    </label>
+                  </div>
+
+                  <div class="style-option">
+                    <input type="radio" id="style-standard" name="travel-style" value="standard" checked>
+                    <label for="style-standard">
+                      <span class="style-name">Standard</span>
+                      <span class="style-note">Comfort &amp; value · × 1.00</span>
+                    </label>
+                  </div>
+
+                  <div class="style-option">
+                    <input type="radio" id="style-luxury" name="travel-style" value="luxury">
+                    <label for="style-luxury">
+                      <span class="style-name">Luxury</span>
+                      <span class="style-note">Five-star finish · × 1.60</span>
+                    </label>
+                  </div>
+                </fieldset>
+              </div>
+
+              <div class="form-field form-field--full">
+                <fieldset class="extras-list">
+                  <legend>Optional extras <span class="field-hint" style="display:inline; font-weight:400;">(per traveller)</span></legend>
+
+                  <label class="extra-option" for="extra-insurance">
+                    <input type="checkbox" id="extra-insurance" name="extras" value="insurance">
+                    <span>Comprehensive travel insurance</span>
+                    <span class="extra-price">+ $49 pp</span>
+                  </label>
+
+                  <label class="extra-option" for="extra-transfers">
+                    <input type="checkbox" id="extra-transfers" name="extras" value="transfers">
+                    <span>Private airport transfers</span>
+                    <span class="extra-price">+ $35 pp</span>
+                  </label>
+
+                  <label class="extra-option" for="extra-excursions">
+                    <input type="checkbox" id="extra-excursions" name="extras" value="excursions">
+                    <span>Guided excursion package</span>
+                    <span class="extra-price">+ $120 pp</span>
+                  </label>
+                </fieldset>
+              </div>
+            </div>
+
+            <div class="calc-actions">
+              <button type="submit" class="btn btn--accent">
+                Calculate My Trip Cost
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+              <button type="reset" class="btn btn--primary">Reset</button>
+            </div>
+          </form>
+
+          <!-- Result panel: aria-live announces new estimates to screen readers -->
+          <aside class="calc-result" id="calc-result" aria-live="polite" data-animate="fade-left">
+            <h2>Your Estimate</h2>
+
+            <div id="calc-placeholder" class="calc-placeholder">
+              <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="8" y2="10.01"/><line x1="12" y1="10" x2="12" y2="10.01"/><line x1="16" y1="10" x2="16" y2="10.01"/><line x1="8" y1="14" x2="8" y2="14.01"/><line x1="12" y1="14" x2="12" y2="14.01"/><line x1="16" y1="14" x2="16" y2="14.01"/><line x1="8" y1="18" x2="8" y2="18.01"/><line x1="12" y1="18" x2="12" y2="18.01"/><line x1="16" y1="18" x2="16" y2="18.01"/></svg>
+              <p>Fill in your travel preferences and press
+                <strong>Calculate</strong> to see your personalised estimate here.</p>
+            </div>
+
+            <div id="calc-output" hidden>
+              <p class="calc-total-caption">Total estimated cost</p>
+              <p class="calc-total" id="calc-total">$0</p>
+              <p class="calc-summary" id="calc-summary"></p>
+
+              <table class="calc-breakdown">
+                <caption>Cost breakdown</caption>
+                <tbody id="calc-breakdown-body"></tbody>
+                <tfoot>
+                  <tr>
+                    <td>Total</td>
+                    <td id="calc-breakdown-total" style="text-align:right;">$0</td>
+                  </tr>
+                </tfoot>
+              </table>
+
+              <p class="calc-note">
+                * Estimates are indicative and based on our current package rates in AUD.
+                Your consultant will confirm a final quote with live airfares and seasonal offers.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!--  How the estimate works  -->
+    <section class="section section--alt" aria-labelledby="rates-heading">
+      <div class="container">
+        <div class="section-head" data-animate="fade-up">
+          <span class="kicker">Transparent Pricing</span>
+          <h2 id="rates-heading">How Your Estimate Is Calculated</h2>
+          <p class="lede">
+            We combine your return flights and daily costs, apply your travel-style multiplier,
+            then add any extras: <strong>travellers × (flight + daily rate × days) × style + extras</strong>.
+          </p>
+        </div>
+
+        <p class="kicker text-center" style="display:block; margin-bottom: 1rem;">Preset package rates (AUD, per traveller)</p>
+        <div class="rates-table-wrap" data-animate="fade-up">
+          <table class="rates-table" aria-label="Preset package rates in Australian dollars per traveller">
+            <thead>
+              <tr>
+                <th scope="col">Destination</th>
+                <th scope="col">Return flight</th>
+                <th scope="col">Daily rate</th>
+                <th scope="col">Example: 2 travellers, 5 days, Standard</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Bali, Indonesia</td><td>$725</td><td>$100</td><td>$2,450</td></tr>
+              <tr><td>Dubai, UAE</td><td>$980</td><td>$175</td><td>$3,710</td></tr>
+              <tr><td>Maldives</td><td>$950</td><td>$265</td><td>$4,550</td></tr>
+              <tr><td>New York, USA</td><td>$1,350</td><td>$225</td><td>$4,950</td></tr>
+              <tr><td>Paris, France</td><td>$1,150</td><td>$185</td><td>$4,150</td></tr>
+              <tr><td>Rome, Italy</td><td>$1,100</td><td>$155</td><td>$3,750</td></tr>
+              <tr><td>Santorini, Greece</td><td>$1,180</td><td>$190</td><td>$4,260</td></tr>
+              <tr><td>Tokyo, Japan</td><td>$1,200</td><td>$165</td><td>$4,050</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="text-center" style="margin-top: 2rem;" data-animate="fade-up">
+          Happy with your estimate? <a href="appointment.html">Book a free appointment</a>
+          and we'll turn it into a full itinerary.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!--  Footer  -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="WanderLux Travel Agency — home">
+            <svg class="brand-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <circle cx="24" cy="24" r="21" stroke="#d4a643" stroke-width="2.5"/>
+              <path d="M24 8l4.5 11.5L40 24l-11.5 4.5L24 40l-4.5-11.5L8 24l11.5-4.5z" fill="#d4a643"/>
+              <circle cx="24" cy="24" r="3.5" fill="#0d2440"/>
+            </svg>
+            <span class="brand-name">Wander<span class="brand-accent">Lux</span></span>
+          </a>
+          <p>Personalised holiday planning, guided tours and customised travel packages for domestic and international destinations.</p>
+          <div class="social-links">
+            <a href="#" aria-label="WanderLux on Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg>
+            </a>
+            <a href="#" aria-label="WanderLux on Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="WanderLux on X (Twitter)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4l7.2 9.3L4.4 20h2.4l5.5-5.4L16.8 20H20l-7.5-9.7L18.9 4h-2.4l-4.9 4.9L7.2 4z"/></svg>
+            </a>
+            <a href="#" aria-label="WanderLux on YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.3-.4-4.8a2.5 2.5 0 0 0-1.8-1.8C19.3 5 12 5 12 5s-7.3 0-8.8.4A2.5 2.5 0 0 0 1.4 7.2C1 8.7 1 12 1 12s0 3.3.4 4.8a2.5 2.5 0 0 0 1.8 1.8c1.5.4 8.8.4 8.8.4s7.3 0 8.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.5.4-4.8.4-4.8zM9.8 15.5v-7l6 3.5z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer-col" aria-label="Footer quick links">
+          <h2>Quick Links</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations &amp; Services</a></li>
+            <li><a href="calculator.html">Trip Cost Calculator</a></li>
+            <li><a href="appointment.html">Appointment Request</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Footer services">
+          <h2>Our Services</h2>
+          <ul class="footer-links">
+            <li><a href="destinations.html#services">Holiday Packages</a></li>
+            <li><a href="destinations.html#services">Guided Tours</a></li>
+            <li><a href="destinations.html#services">Flights &amp; Hotels</a></li>
+            <li><a href="destinations.html#services">Honeymoon Specials</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h2>Contact Us</h2>
+          <ul class="footer-contact">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Level 12, 200 George Street,<br>Sydney NSW 2000, Australia</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+61290001234">+61 2 9000 1234</a>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+              <a href="mailto:bookings@wanderlux.com.au">bookings@wanderlux.com.au</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="footer-year">2026</span> WanderLux Travel Agency. All rights reserved.</p>
+        <p>Crafted with care for unforgettable journeys.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+</body>
+</html>

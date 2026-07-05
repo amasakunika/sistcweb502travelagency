@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO -->
+  <title>WanderLux Travel Agency | Personalised Holidays, Tours &amp; Travel Packages</title>
+  <meta name="description" content="WanderLux Travel Agency crafts personalised holiday planning, guided tours and customised travel packages for domestic and international destinations. Estimate your trip cost online today.">
+  <meta name="keywords" content="travel agency, holiday packages, guided tours, honeymoon specials, flights and hotels, trip cost calculator">
+  <meta name="author" content="WanderLux Travel Agency">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="WanderLux Travel Agency | Personalised Holidays &amp; Tours">
+  <meta property="og:description" content="Personalised holiday planning, guided tours and customised travel packages for domestic and international destinations.">
+  <meta property="og:image" content="images/hero-bali.jpg">
+  <!-- Favicon & fonts -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <!-- Structured data for search engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "WanderLux Travel Agency",
+    "description": "Personalised holiday planning, guided tours and customised travel packages for domestic and international destinations.",
+    "telephone": "+61 2 9000 1234",
+    "email": "bookings@wanderlux.com.au",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Level 12, 200 George Street",
+      "addressLocality": "Sydney",
+      "addressRegion": "NSW",
+      "postalCode": "2000",
+      "addressCountry": "AU"
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!--  Header / Navigation  -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="WanderLux Travel Agency — home">
+        <svg class="brand-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" stroke="#d4a643" stroke-width="2.5"/>
+          <path d="M24 8l4.5 11.5L40 24l-11.5 4.5L24 40l-4.5-11.5L8 24l11.5-4.5z" fill="#d4a643"/>
+          <circle cx="24" cy="24" r="3.5" fill="#0d2440"/>
+        </svg>
+        <span class="brand-name">Wander<span class="brand-accent">Lux</span></span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="primary-menu">
+        <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+        <li><a class="nav-link" href="destinations.html">Destinations &amp; Services</a></li>
+        <li><a class="nav-link" href="calculator.html">Trip Cost Calculator</a></li>
+        <li><a class="nav-link" href="appointment.html">Appointment</a></li>
+        <li><a class="nav-link" href="about.html">About Us</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <!-- Single stable page heading for SEO / accessibility. The rotating banner
+         titles below use <p> because they change with each slide. -->
+    <h1 class="visually-hidden">WanderLux Travel Agency — Personalised Holidays, Guided Tours &amp; Travel Packages</h1>
+
+    <!--  Hero carousel: rotating banner of featured destinations  -->
+    <section class="hero-carousel" aria-roledescription="carousel" aria-label="Featured destinations" tabindex="0">
+      <div class="carousel-track">
+        <div class="carousel-slide is-active" aria-hidden="false" role="group" aria-roledescription="slide" aria-label="Slide 1 of 4">
+          <img src="images/hero-bali.jpg" alt="Turquoise water and golden sand on a tropical beach in Bali, Indonesia" width="1600" height="900" fetchpriority="high">
+          <div class="carousel-caption">
+            <span class="badge">Featured Destination</span>
+            <p class="hero-title">Escape to Bali's Island Paradise</p>
+            <p>Seven days of temples, rice terraces and sunset beaches — personally planned by our travel consultants.</p>
+            <div class="hero-actions">
+              <a class="btn btn--accent" href="destinations.html">Explore Packages</a>
+              <a class="btn btn--ghost" href="calculator.html?destination=bali">Estimate My Trip</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-slide" aria-hidden="true" role="group" aria-roledescription="slide" aria-label="Slide 2 of 4">
+          <img src="images/hero-paris.jpg" alt="The Eiffel Tower rising above the Seine River at dusk in Paris" width="1600" height="900" loading="lazy">
+          <div class="carousel-caption">
+            <span class="badge">City Break</span>
+            <p class="hero-title">Fall in Love with Paris</p>
+            <p>Museums, patisseries and river cruises on the Seine — the city of light, tailored to your pace.</p>
+            <div class="hero-actions">
+              <a class="btn btn--accent" href="destinations.html">Explore Packages</a>
+              <a class="btn btn--ghost" href="calculator.html?destination=paris">Estimate My Trip</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-slide" aria-hidden="true" role="group" aria-roledescription="slide" aria-label="Slide 3 of 4">
+          <img src="images/hero-maldives.jpg" alt="Overwater villas stretching across a clear blue lagoon in the Maldives" width="1600" height="900" loading="lazy">
+          <div class="carousel-caption">
+            <span class="badge">Honeymoon Special</span>
+            <p class="hero-title">Unwind in the Maldives</p>
+            <p>Overwater villas, private dinners and coral reefs — the ultimate romantic getaway awaits.</p>
+            <div class="hero-actions">
+              <a class="btn btn--accent" href="destinations.html">Explore Packages</a>
+              <a class="btn btn--ghost" href="calculator.html?destination=maldives">Estimate My Trip</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-slide" aria-hidden="true" role="group" aria-roledescription="slide" aria-label="Slide 4 of 4">
+          <img src="images/hero-tokyo.jpg" alt="A busy neon-lit street in Tokyo, Japan at night" width="1600" height="900" loading="lazy">
+          <div class="carousel-caption">
+            <span class="badge">Guided Tour</span>
+            <p class="hero-title">Discover the Wonders of Tokyo</p>
+            <p>From ancient shrines to futuristic skylines — explore Japan with our expert local guides.</p>
+            <div class="hero-actions">
+              <a class="btn btn--accent" href="destinations.html">Explore Packages</a>
+              <a class="btn btn--ghost" href="calculator.html?destination=tokyo">Estimate My Trip</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-btn carousel-btn--prev" aria-label="Previous slide">&#10094;</button>
+      <button class="carousel-btn carousel-btn--next" aria-label="Next slide">&#10095;</button>
+
+      <div class="carousel-dots" role="group" aria-label="Choose a slide">
+        <button class="carousel-dot is-active" aria-current="true" aria-label="Go to slide 1: Bali"></button>
+        <button class="carousel-dot" aria-current="false" aria-label="Go to slide 2: Paris"></button>
+        <button class="carousel-dot" aria-current="false" aria-label="Go to slide 3: Maldives"></button>
+        <button class="carousel-dot" aria-current="false" aria-label="Go to slide 4: Tokyo"></button>
+      </div>
+    </section>
+
+    <!--  Welcome / introduction  -->
+    <section class="section" aria-labelledby="welcome-heading">
+      <div class="container split">
+        <div data-animate="fade-right">
+          <div class="section-head section-head--left">
+            <span class="kicker">Welcome to WanderLux</span>
+            <h2 id="welcome-heading">Your Journey, Crafted to Perfection</h2>
+          </div>
+          <p>
+            WanderLux Travel Agency is a boutique travel service provider offering
+            <strong>personalised holiday planning, guided tours and customised travel packages</strong>
+            for domestic and international destinations. Whether you dream of island escapes,
+            European city breaks or once-in-a-lifetime honeymoons, our consultants design every
+            itinerary around you — your budget, your pace, your style.
+          </p>
+          <ul class="checklist">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Tailor-made itineraries for every budget and travel style
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Instant online trip cost estimates before you commit
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              One-on-one appointments with expert travel consultants
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              24/7 support from departure to the flight home
+            </li>
+          </ul>
+          <p style="margin-top: 1.6rem;">
+            <a class="btn btn--primary" href="about.html">Learn More About Us</a>
+          </p>
+        </div>
+        <div class="split-media" data-animate="fade-left">
+          <img src="images/home-welcome.jpg" alt="A traveller with a backpack gazing across a calm mountain lake" width="1000" height="800" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!--  Why choose us  -->
+    <section class="section section--alt" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-head" data-animate="fade-up">
+          <span class="kicker">Why WanderLux</span>
+          <h2 id="why-heading">Travel Planning Without the Stress</h2>
+          <p class="lede">Every detail handled by professionals, so all you have to do is enjoy the journey.</p>
+        </div>
+
+        <div class="grid grid--4">
+          <article class="feature-card" data-animate="fade-up">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3>Personalised Planning</h3>
+            <p>Itineraries built around your interests, dates and budget — never off-the-shelf.</p>
+          </article>
+
+          <article class="feature-card" data-animate="fade-up" data-delay="120">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>Expert Local Guides</h3>
+            <p>Hand-picked, accredited guides who bring every destination's history and culture to life.</p>
+          </article>
+
+          <article class="feature-card" data-animate="fade-up" data-delay="240">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3>Transparent Pricing</h3>
+            <p>Estimate your trip cost online in seconds — clear rates, no hidden fees, no surprises.</p>
+          </article>
+
+          <article class="feature-card" data-animate="fade-up" data-delay="360">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+            </div>
+            <h3>24/7 Traveller Support</h3>
+            <p>Our support team is one call away, anywhere in the world, at any hour of your trip.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--  Popular travel packages  -->
+    <section class="section" aria-labelledby="packages-heading">
+      <div class="container">
+        <div class="section-head" data-animate="fade-up">
+          <span class="kicker">Popular Travel Packages</span>
+          <h2 id="packages-heading">Our Most-Loved Getaways</h2>
+          <p class="lede">Hand-crafted holiday packages our travellers book again and again.</p>
+        </div>
+
+        <div class="grid grid--4">
+          <article class="card" data-animate="fade-up">
+            <div class="card-media">
+              <span class="badge">Best Seller</span>
+              <img src="images/dest-bali.jpg" alt="The Ulun Danu Beratan water temple on a lake in Bali, Indonesia" width="800" height="600" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Bali Island Escape</h3>
+              <p class="card-meta">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                7 days · 6 nights
+              </p>
+              <p>Temples, waterfalls and beach clubs with a private driver and hand-picked villas.</p>
+              <div class="card-foot">
+                <span class="price">$1,425 <small>from, per person</small></span>
+                <a class="card-link" href="calculator.html?destination=bali">Estimate trip →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-animate="fade-up" data-delay="120">
+            <div class="card-media">
+              <span class="badge">Guided Tour</span>
+              <img src="images/pkg-europe.jpg" alt="The Rialto Bridge arching over the Grand Canal in Venice, Italy" width="800" height="600" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Grand European Tour</h3>
+              <p class="card-meta">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                10 days · Paris &amp; Rome
+              </p>
+              <p>Two iconic capitals, high-speed rail between them, and expert guides throughout.</p>
+              <div class="card-foot">
+                <span class="price">$3,190 <small>from, per person</small></span>
+                <a class="card-link" href="calculator.html?destination=paris">Estimate trip →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-animate="fade-up" data-delay="240">
+            <div class="card-media">
+              <span class="badge">Honeymoon</span>
+              <img src="images/dest-maldives.jpg" alt="Aerial view of overwater villas linked by wooden walkways in the Maldives" width="800" height="600" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Maldives Honeymoon Retreat</h3>
+              <p class="card-meta">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                5 days · 4 nights
+              </p>
+              <p>A luxury overwater villa, candle-lit beach dinners and a sunset dolphin cruise.</p>
+              <div class="card-foot">
+                <span class="price">$3,640 <small>from, per person</small></span>
+                <a class="card-link" href="calculator.html?destination=maldives">Estimate trip →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-animate="fade-up" data-delay="360">
+            <div class="card-media">
+              <span class="badge">New</span>
+              <img src="images/dest-tokyo.jpg" alt="Colourful billboards above a crossing in central Tokyo" width="800" height="600" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Tokyo Discovery</h3>
+              <p class="card-meta">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                6 days · 5 nights
+              </p>
+              <p>Shrines, sushi-making classes and a day trip to Mount Fuji with a local guide.</p>
+              <div class="card-foot">
+                <span class="price">$2,190 <small>from, per person</small></span>
+                <a class="card-link" href="calculator.html?destination=tokyo">Estimate trip →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="text-center" style="margin-top: 2.4rem;" data-animate="fade-up">
+          <a class="btn btn--primary" href="destinations.html">View All Destinations &amp; Services</a>
+        </p>
+      </div>
+    </section>
+
+    <!--  Stats band (animated counters)  -->
+    <section class="section stats-band" aria-label="WanderLux in numbers">
+      <div class="container">
+        <div class="stats-grid">
+          <div data-animate="fade-up">
+            <p class="stat-number"><span data-counter="45" data-suffix="+">0</span></p>
+            <p class="stat-label">Destinations</p>
+          </div>
+          <div data-animate="fade-up" data-delay="120">
+            <p class="stat-number"><span data-counter="1200" data-suffix="+">0</span></p>
+            <p class="stat-label">Happy Travellers</p>
+          </div>
+          <div data-animate="fade-up" data-delay="240">
+            <p class="stat-number"><span data-counter="150" data-suffix="+">0</span></p>
+            <p class="stat-label">Curated Packages</p>
+          </div>
+          <div data-animate="fade-up" data-delay="360">
+            <p class="stat-number"><span data-counter="98" data-suffix="%">0</span></p>
+            <p class="stat-label">Satisfaction Rate</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  Testimonials  -->
+    <section class="section section--alt" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-head" data-animate="fade-up">
+          <span class="kicker">Traveller Stories</span>
+          <h2 id="testimonials-heading">What Our Travellers Say</h2>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="testimonial-card" data-animate="fade-up">
+            <p class="testimonial-stars" aria-label="Rated 5 out of 5 stars">★★★★★</p>
+            <blockquote>
+              “WanderLux planned our Bali trip down to the last detail. The cost estimate on
+              their website matched our final quote almost exactly — no surprises at all.”
+            </blockquote>
+            <footer class="testimonial-author">
+              <span class="testimonial-avatar" aria-hidden="true">SM</span>
+              <div>
+                <strong>Sarah Mitchell</strong>
+                <span>Bali Island Escape, March 2026</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card" data-animate="fade-up" data-delay="120">
+            <p class="testimonial-stars" aria-label="Rated 5 out of 5 stars">★★★★★</p>
+            <blockquote>
+              “Our consultant reshaped the whole European tour around our anniversary.
+              The guided tours were outstanding — we felt looked after the entire time.”
+            </blockquote>
+            <footer class="testimonial-author">
+              <span class="testimonial-avatar" aria-hidden="true">JC</span>
+              <div>
+                <strong>James &amp; Priya Chandra</strong>
+                <span>Grand European Tour, January 2026</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card" data-animate="fade-up" data-delay="240">
+            <p class="testimonial-stars" aria-label="Rated 5 out of 5 stars">★★★★★</p>
+            <blockquote>
+              “Booking the appointment online took two minutes and the team replied the same
+              day. Best travel agency experience we've ever had — highly recommended.”
+            </blockquote>
+            <footer class="testimonial-author">
+              <span class="testimonial-avatar" aria-hidden="true">LW</span>
+              <div>
+                <strong>Liam Walker</strong>
+                <span>Tokyo Discovery, February 2026</span>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--  Call to action  -->
+    <section class="section cta-band" aria-labelledby="cta-heading">
+      <div class="container" data-animate="zoom-in">
+        <h2 id="cta-heading">Ready to Plan Your Next Adventure?</h2>
+        <p>Get an instant trip estimate online, or book a free appointment with one of our travel consultants.</p>
+        <div class="hero-actions">
+          <a class="btn btn--accent" href="calculator.html">Try the Trip Cost Calculator</a>
+          <a class="btn btn--ghost" href="appointment.html">Request an Appointment</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--  Footer  -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="WanderLux Travel Agency — home">
+            <svg class="brand-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <circle cx="24" cy="24" r="21" stroke="#d4a643" stroke-width="2.5"/>
+              <path d="M24 8l4.5 11.5L40 24l-11.5 4.5L24 40l-4.5-11.5L8 24l11.5-4.5z" fill="#d4a643"/>
+              <circle cx="24" cy="24" r="3.5" fill="#0d2440"/>
+            </svg>
+            <span class="brand-name">Wander<span class="brand-accent">Lux</span></span>
+          </a>
+          <p>Personalised holiday planning, guided tours and customised travel packages for domestic and international destinations.</p>
+          <div class="social-links">
+            <a href="#" aria-label="WanderLux on Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg>
+            </a>
+            <a href="#" aria-label="WanderLux on Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="WanderLux on X (Twitter)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4l7.2 9.3L4.4 20h2.4l5.5-5.4L16.8 20H20l-7.5-9.7L18.9 4h-2.4l-4.9 4.9L7.2 4z"/></svg>
+            </a>
+            <a href="#" aria-label="WanderLux on YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.3-.4-4.8a2.5 2.5 0 0 0-1.8-1.8C19.3 5 12 5 12 5s-7.3 0-8.8.4A2.5 2.5 0 0 0 1.4 7.2C1 8.7 1 12 1 12s0 3.3.4 4.8a2.5 2.5 0 0 0 1.8 1.8c1.5.4 8.8.4 8.8.4s7.3 0 8.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.5.4-4.8.4-4.8zM9.8 15.5v-7l6 3.5z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer-col" aria-label="Footer quick links">
+          <h2>Quick Links</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations &amp; Services</a></li>
+            <li><a href="calculator.html">Trip Cost Calculator</a></li>
+            <li><a href="appointment.html">Appointment Request</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Footer services">
+          <h2>Our Services</h2>
+          <ul class="footer-links">
+            <li><a href="destinations.html#services">Holiday Packages</a></li>
+            <li><a href="destinations.html#services">Guided Tours</a></li>
+            <li><a href="destinations.html#services">Flights &amp; Hotels</a></li>
+            <li><a href="destinations.html#services">Honeymoon Specials</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h2>Contact Us</h2>
+          <ul class="footer-contact">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Level 12, 200 George Street,<br>Sydney NSW 2000, Australia</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+61290001234">+61 2 9000 1234</a>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+              <a href="mailto:bookings@wanderlux.com.au">bookings@wanderlux.com.au</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="footer-year">2026</span> WanderLux Travel Agency. All rights reserved.</p>
+        <p>Crafted with care for unforgettable journeys.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+</body>
+</html>
